@@ -34,8 +34,9 @@ Siga a ordem. Se já domina uma etapa, confira apenas a última coluna.
 | 3 | VS Code: seção 7 do [guia de WSL](https://pijunior-ufmg.github.io/pi-lib/tools/wsl-windows/) no Windows, ou [instalação oficial](https://code.visualstudio.com/docs/setup/setup-overview) nos demais | `code .` abre a pasta atual |
 | 4 | [Git](https://pijunior-ufmg.github.io/pi-lib/tools/git/) | `git config --list` mostra seu nome e seu e-mail |
 | 5 | [GitHub](https://pijunior-ufmg.github.io/pi-lib/tools/github/) e [chave SSH](https://docs.github.com/pt/authentication/connecting-to-github-with-ssh) | `ssh -T git@github.com` responde com o seu usuário |
-| 6 | [Python com uv](https://pijunior-ufmg.github.io/pi-lib/tools/python-uv/), seções 5 a 7 | `uv --version` mostra a versão instalada |
-| 7 | [Docker](https://pijunior-ufmg.github.io/pi-lib/tools/docker/) e [instalação no Ubuntu](https://docs.docker.com/engine/install/ubuntu/) (no macOS, use o [Docker Desktop](https://docs.docker.com/desktop/setup/install/mac-install/)) | `docker run hello-world` e `docker compose version` funcionam |
+| 6 | **Primeiro Pull Request** no [pi-treino](https://github.com/Pijunior-TRAINEE/pi-treino) | Seu PR aparece como **Merged** |
+| 7 | [Python com uv](https://pijunior-ufmg.github.io/pi-lib/tools/python-uv/), seções 5 a 7 | `uv --version` mostra a versão instalada |
+| 8 | [Docker](https://pijunior-ufmg.github.io/pi-lib/tools/docker/) e [instalação no Ubuntu](https://docs.docker.com/engine/install/ubuntu/) (no macOS, use o [Docker Desktop](https://docs.docker.com/desktop/setup/install/mac-install/)) | `docker run hello-world` e `docker compose version` funcionam |
 
 **Está começando a programar?** Leia também [Lógica de Programação](https://pijunior-ufmg.github.io/pi-lib/fundamentos/logica-programacao/) e [Python: Fundamentos](https://pijunior-ufmg.github.io/pi-lib/fundamentos/python/), e faça os [exercícios de nivelamento](https://pijunior-trainee.github.io/trainee-python/nivelamento/).
 
@@ -89,7 +90,7 @@ As trilhas cobrem os fundamentos. O aprofundamento fica na [Pi lib](https://piju
 
 ## Como entregar
 
-1. Faça um **fork** do repositório da trilha. Se for o seu primeiro, veja [como criar um fork](https://docs.github.com/pt/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo).
+1. Faça um **fork** do repositório da trilha. Se ainda não fez isso, pratique antes no [pi-treino](https://github.com/Pijunior-TRAINEE/pi-treino) ou veja [como criar um fork](https://docs.github.com/pt/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo).
 2. Clone o seu fork e crie uma **branch** para a entrega.
 3. Trabalhe apenas na sua pasta, dentro de `entregas/`.
 4. Abra um **Pull Request** para a `main` do repositório oficial.
