@@ -2,121 +2,135 @@
 
 **Explore. Investigue. Construa.**
 
-Bem-vindo ao ambiente de desenvolvimento do **Trainee de Projetos da Pi Júnior**, empresa júnior do Instituto de Ciências Exatas da Universidade Federal de Minas Gerais (UFMG).
+Boas-vindas ao **Trainee de Projetos da Pi Júnior**, empresa júnior do Instituto de Ciências Exatas da Universidade Federal de Minas Gerais (UFMG).
 
-Esta organização reúne os repositórios, materiais e projetos que compõem nossa jornada de capacitação em engenharia de software, dados e inteligência artificial.
-
-Mais do que aprender ferramentas e linguagens de programação, nosso propósito é desenvolver profissionais capazes de investigar problemas, aprender autonomamente e construir soluções tecnológicas.
+Aqui ficam as trilhas, os desafios e os projetos da sua formação em engenharia de software, dados e inteligência artificial. Mais do que ensinar ferramentas, queremos formar pessoas que investigam problemas, aprendem com autonomia e constroem soluções.
 
 > Não esperamos que você saiba tudo. Esperamos que tenha curiosidade para descobrir.
 
+**Acabou de chegar?** Faça o [nivelamento inicial](#nivelamento-inicial), leia [como entregar](#como-entregar) e comece pela primeira trilha da [jornada](#nossa-jornada).
+
 ---
 
-## Explore os repositórios
+## Nivelamento inicial
 
-Cada repositório possui uma responsabilidade dentro do nosso ecossistema. Explore suas estruturas, consulte a documentação e descubra como as diferentes partes se conectam.
+Antes da primeira trilha, prepare seu computador com os guias da [**Pi lib**](https://pijunior-ufmg.github.io/pi-lib/), a base de conhecimento da Pi Júnior. Você vai voltar a ela durante todo o programa.
 
-| Repositório | Descrição |
-|---|---|
-| [`trainee-docs`](https://github.com/pijunior-trainee-2027/trainee-docs) | **Documentação:** conteúdos técnicos, referências, desafios e orientações da trilha de capacitação. |
-| [`template-desafio-dados`](https://github.com/pijunior-trainee-2027/template-desafio-dados) | **Inteligência de Mercado:** estrutura inicial e recursos para o desenvolvimento do primeiro projeto prático. |
-| [`template-desafio-ia`](https://github.com/pijunior-trainee-2027/template-desafio-ia) | **Automação e Agentes:** estrutura inicial para o desenvolvimento de soluções envolvendo IA generativa, RAG e chatbots. |
-| [`.github`](https://github.com/pijunior-trainee-2027/.github) | **Organização:** configurações compartilhadas, modelos de Issues, Pull Requests e orientações de contribuição. |
+> [!IMPORTANT]
+> **No Windows, o uso do WSL é obrigatório.** Ele instala um Linux (Ubuntu) dentro do Windows, para que toda a turma trabalhe no mesmo ambiente.
+>
+> - Comece pela etapa 1 e rode os comandos das etapas seguintes **no terminal do Ubuntu**, não no PowerShell.
+> - Nos guias, siga sempre as instruções de **Linux**. A exceção é o VS Code, que é instalado no Windows.
+> - Guarde seus projetos em `~/projetos`, dentro do Ubuntu.
+>
+> Em Linux ou macOS, pule a etapa 1.
 
-*Os links acima utilizam a URL prevista para a organização e devem ser ajustados caso o nome definitivo seja diferente.*
+Siga a ordem. Se já domina uma etapa, confira apenas a última coluna.
+
+| Etapa | Guia | Pronto quando |
+|---|---|---|
+| 1 | [WSL](https://pijunior-ufmg.github.io/pi-lib/tools/wsl-windows/) (obrigatório no Windows) | No PowerShell, `wsl --list --verbose` mostra o Ubuntu na versão 2 |
+| 2 | [Terminal](https://pijunior-ufmg.github.io/pi-lib/tools/terminal-bash/), até a seção 4.2 | Você cria, move e encontra pastas sem usar o mouse |
+| 3 | VS Code: seção 7 do [guia de WSL](https://pijunior-ufmg.github.io/pi-lib/tools/wsl-windows/) no Windows, ou [instalação oficial](https://code.visualstudio.com/docs/setup/setup-overview) nos demais | `code .` abre a pasta atual |
+| 4 | [Git](https://pijunior-ufmg.github.io/pi-lib/tools/git/) | `git config --list` mostra seu nome e seu e-mail |
+| 5 | [GitHub](https://pijunior-ufmg.github.io/pi-lib/tools/github/) e [chave SSH](https://docs.github.com/pt/authentication/connecting-to-github-with-ssh) | `ssh -T git@github.com` responde com o seu usuário |
+| 6 | [Python com uv](https://pijunior-ufmg.github.io/pi-lib/tools/python-uv/), seções 5 a 7 | `uv --version` mostra a versão instalada |
+| 7 | [Docker](https://pijunior-ufmg.github.io/pi-lib/tools/docker/) e [instalação no Ubuntu](https://docs.docker.com/engine/install/ubuntu/) (no macOS, use o [Docker Desktop](https://docs.docker.com/desktop/setup/install/mac-install/)) | `docker run hello-world` e `docker compose version` funcionam |
+
+**Está começando a programar?** Leia também [Lógica de Programação](https://pijunior-ufmg.github.io/pi-lib/fundamentos/logica-programacao/) e [Python: Fundamentos](https://pijunior-ufmg.github.io/pi-lib/fundamentos/python/), e faça os [exercícios de nivelamento](https://pijunior-trainee.github.io/trainee-python/nivelamento/).
+
+Travou na instalação? Isso é comum. Anote o comando e a mensagem de erro, e siga a [escada de ajuda](#como-lidar-com-um-problema).
 
 ---
 
 ## Nossa jornada
 
-O programa está organizado em cinco semanas, combinando fundamentos técnicos, investigação individual e desenvolvimento colaborativo.
+São quatro semanas de fundamentos e duas de projeto final, entre janeiro e o início de março de 2027. A dedicação esperada é de 15 a 25 horas por semana, conforme o seu nível.
 
-| Etapa | Tema | Principais conhecimentos |
+| Semana | Trilhas | O que você aprende |
 |---|---|---|
-| 01 | Cultura e Ferramental | Git, GitHub, Python, Kanban e pesquisa técnica. |
-| 02 | Dados e Visualização | Pandas, NumPy, Matplotlib, análise exploratória e Power BI. |
-| 03 | Web, IA e Conversação | HTTP, APIs, Web Scraping, LLMs, agentes, RAG e Webhooks. |
-| 04 | Projeto: Inteligência de Mercado | Extração, tratamento, persistência e visualização de dados. |
-| 05 | Projeto: Automação e Agentes | APIs, IA generativa, RAG, chatbots e desenvolvimento em equipe. |
+| 1 | Nivelamento, Kanban, Git e GitHub | Preparar o ambiente, organizar o trabalho e colaborar em código |
+| 2 | Python e SQL | Coletar, validar, guardar e consultar dados |
+| 3 | Dados e Web | Analisar dados, criar painéis e entender como a web funciona |
+| 4 | IA e Web | Construir e testar uma solução com IA, e conectar sistemas |
+| 5 e 6 | Projeto final | Resolver um problema em equipe, do backlog à demonstração |
 
-Os projetos são orientados por problemas e requisitos de negócio. Não há uma solução única a ser reproduzida: o objetivo é desenvolver a capacidade de investigar, tomar decisões e justificar escolhas técnicas.
+**Cada pessoa tem um ritmo.** Quem já domina um conteúdo pode adiantar a trilha seguinte, depois de mostrar isso em um desafio curto.
+
+Em algumas sextas-feiras, pequenos grupos recebem um problema novo, sem tutorial nem solução pronta. O que conta é a investigação, inclusive os caminhos que não deram certo.
+
+### Projeto final
+
+A turma se divide em quatro squads. Cada um recebe um backlog e trabalha em uma sprint de 15 dias, com planejamento, reuniões diárias, revisão e retrospectiva. Não há uma solução única: o time precisa investigar, decidir e justificar suas escolhas.
 
 ---
 
-## Nossa metodologia
+## Trilhas
 
-Acreditamos que a autonomia é uma das principais competências de um profissional de tecnologia.
+Leia o conteúdo no **site** e use o **repositório** para entregar.
 
-Por isso, nossa metodologia não se limita a tutoriais passo a passo. Cada módulo combina:
+| Trilha | Conteúdo | Acesso |
+|---|---|---|
+| **Kanban** | Metodologia ágil, Scrum e gestão de tarefas | [Site](https://pijunior-trainee.github.io/trainee-kanban/) · [Repositório](https://github.com/Pijunior-TRAINEE/trainee-kanban) |
+| **Git** | Commits, branches e resolução de conflitos | [Site](https://pijunior-trainee.github.io/trainee-git/) · [Repositório](https://github.com/Pijunior-TRAINEE/trainee-git) |
+| **GitHub** | Issues, Pull Requests e revisão de código | [Site](https://pijunior-trainee.github.io/trainee-github/) · [Repositório](https://github.com/Pijunior-TRAINEE/trainee-github) |
+| **Python** | Fundamentos, APIs e validação de dados | [Site](https://pijunior-trainee.github.io/trainee-python/) · [Repositório](https://github.com/Pijunior-TRAINEE/trainee-python) |
+| **SQL** | Consultas, modelagem e integração com Python | [Site](https://pijunior-trainee.github.io/trainee-SQL/) · [Repositório](https://github.com/Pijunior-TRAINEE/trainee-SQL) |
+| **Dados** | Pandas, visualização, base de estatística e Streamlit | [Site](https://pijunior-trainee.github.io/trainee-dados/) · [Repositório](https://github.com/Pijunior-TRAINEE/trainee-dados) |
+| **Web** | HTTP, APIs, servidores e webhooks | Em breve |
+| **IA** | Fundamentos de LLM, arquitetura e testes | Em breve |
+| **Projeto final** | Repositório base e backlog do squad | Em breve |
 
-- **Fundamentos:** compreensão dos conceitos e de sua aplicação.
-- **Referências:** documentação oficial e materiais técnicos selecionados.
-- **Desafios:** problemas abertos que estimulam a investigação.
-- **Experimentação:** liberdade para testar ferramentas e diferentes abordagens.
-- **Documentação:** registro dos aprendizados e das decisões tomadas.
+### Quer ir além?
 
-Durante o treinamento, você será incentivado a pesquisar antes de perguntar, experimentar antes de concluir e documentar aquilo que descobrir.
+As trilhas cobrem os fundamentos. O aprofundamento fica na [Pi lib](https://pijunior-ufmg.github.io/pi-lib/), que terá percursos para três perfis: **IA**, **Dados** e **Web**.
+
+---
+
+## Como entregar
+
+1. Faça um **fork** do repositório da trilha. Se for o seu primeiro, veja [como criar um fork](https://docs.github.com/pt/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo).
+2. Clone o seu fork e crie uma **branch** para a entrega.
+3. Trabalhe apenas na sua pasta, dentro de `entregas/`.
+4. Abra um **Pull Request** para a `main` do repositório oficial.
+5. Responda à revisão e faça os ajustes pedidos.
+
+O caminho exato da pasta e o nome da branch estão em cada módulo.
+
+> [!WARNING]
+> Os repositórios são públicos. Nunca envie senhas, chaves de API, arquivos `.env` ou dados pessoais.
+
+---
+
+## Como aprendemos
+
+Cada módulo traz o essencial, boas referências e um **desafio aberto**, com pistas em vez de passo a passo. No fim, você registra em uma nota curta o que fez, o que deu errado e o que descobriu.
 
 ### Como lidar com um problema?
 
-Quando encontrar uma dificuldade, percorra nossa escada de ajuda:
+Siga esta escada, na ordem, e anote o que já tentou:
 
 1. Consulte a documentação oficial.
-2. Pesquise na web e investigue issues de projetos.
-3. Utilize IA como ferramenta de aprendizado e valide as respostas.
+2. Pesquise na web e nas issues do projeto.
+3. Use IA como tutora: peça explicações, confira as respostas e conte na nota como usou.
 4. Converse com seus colegas.
 5. Procure seu mentor.
 
-Saber resolver um problema é importante. Saber investigar, explicar e compartilhar como ele foi resolvido é igualmente importante.
+Resolver um problema é importante. Saber explicar como ele foi resolvido vale tanto quanto.
+
+### O que avaliamos
+
+| Competência | Como ela aparece |
+|---|---|
+| **Autonomia** | Você pesquisa, testa e faz boas perguntas |
+| **Qualidade técnica** | Outra pessoa consegue ler e rodar o seu código |
+| **Comunicação** | Suas notas e demonstrações são claras |
+| **Colaboração** | Você revisa, ajuda e mantém o trabalho visível para o time |
 
 ---
 
-## Colaboração e engenharia
+**Este espaço foi feito para ser explorado.** Faça perguntas, teste hipóteses e compartilhe o que descobrir.
 
-O GitHub é o nosso principal ambiente de desenvolvimento colaborativo.
-
-Ao longo da jornada, utilizaremos:
-
-- **Git e GitHub:** versionamento e organização do código.
-- **Issues:** registro e acompanhamento de atividades.
-- **GitHub Projects:** planejamento e gestão do fluxo de trabalho.
-- **Pull Requests:** compartilhamento e integração de contribuições.
-- **Code Review:** revisão técnica e troca de conhecimento.
-- **Markdown:** documentação de projetos e aprendizados.
-
-A colaboração não acontece apenas quando escrevemos código juntos. Ela também acontece quando documentamos uma descoberta, revisamos uma implementação ou ajudamos alguém a superar um bloqueio.
-
----
-
-## Por onde começar?
-
-Se você acabou de chegar, recomendamos explorar os repositórios nesta ordem:
-
-1. **[Documentação do Trainee](https://github.com/pijunior-trainee-2027/trainee-docs):** conheça a trilha, os módulos e os desafios.
-2. **[Projeto de Dados](https://github.com/pijunior-trainee-2027/template-desafio-dados):** explore a estrutura inicial do primeiro projeto.
-3. **[Projeto de IA](https://github.com/pijunior-trainee-2027/template-desafio-ia):** descubra os componentes e as possibilidades do segundo projeto.
-
-Não se limite ao que está listado aqui. Explore os arquivos, leia os READMEs, investigue as tecnologias e procure entender como cada componente funciona.
-
----
-
-## Mais do que ferramentas, profissionais
-
-Ao final desta jornada, queremos que você tenha desenvolvido:
-
-- Autonomia para aprender novas tecnologias.
-- Capacidade de investigar e resolver problemas.
-- Fundamentos sólidos de engenharia de software.
-- Pensamento crítico para avaliar soluções técnicas.
-- Comunicação e documentação claras.
-- Capacidade de colaborar e construir em equipe.
-
-**Este espaço foi construído para ser explorado.**
-
-Faça perguntas, teste hipóteses, compartilhe descobertas e não tenha medo de experimentar.
-
-Seja bem-vindo à equipe de Projetos!
-
----
+Seja bem-vindo(a) à equipe de Projetos!
 
 **Pi Júnior · UFMG · 2027**
