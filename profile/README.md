@@ -10,6 +10,8 @@ Aqui ficam as trilhas, os desafios e os projetos da sua formação em engenharia
 
 **Acabou de chegar?** Faça o [nivelamento inicial](#nivelamento-inicial), leia [como entregar](#como-entregar) e comece pela primeira trilha da [jornada](#nossa-jornada).
 
+**Tem uma dúvida, ideia ou reclamação?** Use o [fórum da turma](https://github.com/orgs/Pijunior-TRAINEE/discussions). Veja [como participar](#fórum-da-turma).
+
 ---
 
 ## Nivelamento inicial
@@ -103,6 +105,29 @@ O caminho exato da pasta e o nome da branch estão em cada módulo.
 
 ---
 
+## Fórum da turma
+
+O [**GitHub Discussions**](https://github.com/orgs/Pijunior-TRAINEE/discussions) é o canal principal para dúvidas, discussões e reclamações. Lá, a resposta para uma pessoa ajuda a turma inteira.
+
+| Você quer | Categoria |
+|---|---|
+| Tirar uma dúvida | [Q&A](https://github.com/orgs/Pijunior-TRAINEE/discussions/categories/q-a) |
+| Discutir um assunto ou fazer uma reclamação | [General](https://github.com/orgs/Pijunior-TRAINEE/discussions/categories/general) |
+| Sugerir uma melhoria | [Ideas](https://github.com/orgs/Pijunior-TRAINEE/discussions/categories/ideas) |
+| Mostrar algo que você fez ou descobriu | [Show and tell](https://github.com/orgs/Pijunior-TRAINEE/discussions/categories/show-and-tell) |
+| Ler os avisos da equipe | [Announcements](https://github.com/orgs/Pijunior-TRAINEE/discussions/categories/announcements) |
+
+**Antes de perguntar,** busque no fórum: alguém pode ter passado pelo mesmo problema.
+
+**Ao perguntar,** conte o que você quer fazer, o que já tentou e qual foi a mensagem de erro, copiada como texto. Quando resolver, marque a resposta que funcionou.
+
+**Ao responder,** dê pistas e explique o raciocínio, sem publicar a solução pronta de um desafio.
+
+> [!WARNING]
+> O fórum é público e mostra o seu usuário. Não publique senhas, chaves de API ou dados pessoais. Se a reclamação envolver uma pessoa ou um assunto delicado, fale em particular com seu mentor ou com alguém da equipe de Projetos.
+
+---
+
 ## Como aprendemos
 
 Cada módulo traz o essencial, boas referências e um **desafio aberto**, com pistas em vez de passo a passo. No fim, você registra em uma nota curta o que fez, o que deu errado e o que descobriu.
@@ -114,7 +139,7 @@ Siga esta escada, na ordem, e anote o que já tentou:
 1. Consulte a documentação oficial.
 2. Pesquise na web e nas issues do projeto.
 3. Use IA como tutora: peça explicações, confira as respostas e conte na nota como usou.
-4. Converse com seus colegas.
+4. Converse com seus colegas e pergunte no [fórum da turma](#fórum-da-turma).
 5. Procure seu mentor.
 
 Resolver um problema é importante. Saber explicar como ele foi resolvido vale tanto quanto.
