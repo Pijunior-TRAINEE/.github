@@ -33,7 +33,7 @@ Siga a ordem. Se já domina uma etapa, confira apenas a última coluna.
 | 2 | [Terminal](https://pijunior-ufmg.github.io/pi-lib/tools/terminal-bash/), até a seção 4.2 | Você cria, move e encontra pastas sem usar o mouse |
 | 3 | VS Code: seção 7 do [guia de WSL](https://pijunior-ufmg.github.io/pi-lib/tools/wsl-windows/) no Windows, ou [instalação oficial](https://code.visualstudio.com/docs/setup/setup-overview) nos demais | `code .` abre a pasta atual |
 | 4 | [Git](https://pijunior-ufmg.github.io/pi-lib/tools/git/) | `git config --list` mostra seu nome e seu e-mail |
-| 5 | [GitHub](https://pijunior-ufmg.github.io/pi-lib/tools/github/) e [chave SSH](https://docs.github.com/pt/authentication/connecting-to-github-with-ssh) | `ssh -T git@github.com` responde com o seu usuário |
+| 5 | [Conectar ao GitHub](https://pijunior-ufmg.github.io/pi-lib/tools/conexao-HTTPS-vs-SSH/) com chave SSH | `ssh -T git@github.com` responde com o seu usuário |
 | 6 | **Primeiro Pull Request** no [pi-treino](https://github.com/Pijunior-TRAINEE/pi-treino) | Seu PR aparece como **Merged** |
 | 7 | [Python com uv](https://pijunior-ufmg.github.io/pi-lib/tools/python-uv/), seções 5 a 7 | `uv --version` mostra a versão instalada |
 | 8 | [Docker](https://pijunior-ufmg.github.io/pi-lib/tools/docker/) e [instalação no Ubuntu](https://docs.docker.com/engine/install/ubuntu/) (no macOS, use o [Docker Desktop](https://docs.docker.com/desktop/setup/install/mac-install/)) | `docker run hello-world` e `docker compose version` funcionam |
