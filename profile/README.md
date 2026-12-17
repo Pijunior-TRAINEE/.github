@@ -40,7 +40,7 @@ Siga a ordem. Se já domina uma etapa, confira apenas a última coluna.
 | 7 | [Python com uv](https://pijunior-ufmg.github.io/pi-lib/tools/python-uv/), seções 5 a 7 | `uv --version` mostra a versão instalada |
 | 8 | [Docker](https://pijunior-ufmg.github.io/pi-lib/tools/docker/) e [instalação no Ubuntu](https://docs.docker.com/engine/install/ubuntu/) (no macOS, use o [Docker Desktop](https://docs.docker.com/desktop/setup/install/mac-install/)) | `docker run hello-world` e `docker compose version` funcionam |
 
-**Está começando a programar?** Leia também [Lógica de Programação](https://pijunior-ufmg.github.io/pi-lib/fundamentos/logica-programacao/) e [Python: Fundamentos](https://pijunior-ufmg.github.io/pi-lib/fundamentos/python/), e faça os [exercícios de nivelamento](https://pijunior-trainee.github.io/trainee-python/nivelamento/).
+**Está começando a programar?** Leia também [Lógica de Programação](https://pijunior-ufmg.github.io/pi-lib/fundamentos/logica-programacao/) e [Python: Fundamentos](https://pijunior-ufmg.github.io/pi-lib/fundamentos/python/), e faça os [exercícios de nivelamento](https://pijunior-trainee.github.io/trainee-python/nivelamento/). Eles usam um notebook no navegador; veja como funciona em [Notebooks Jupyter](https://pijunior-ufmg.github.io/pi-lib/tools/jupyter-notebook/).
 
 Travou na instalação? Isso é comum. Anote o comando e a mensagem de erro, e siga a [escada de ajuda](#como-lidar-com-um-problema).
 
