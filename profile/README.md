@@ -60,7 +60,23 @@ São quatro semanas de fundamentos e duas de projeto final, entre janeiro e o in
 
 **Cada pessoa tem um ritmo.** Quem já domina um conteúdo pode adiantar a trilha seguinte, depois de mostrar isso em um desafio curto.
 
-Em algumas sextas-feiras, pequenos grupos recebem um problema novo, sem tutorial nem solução pronta. O que conta é a investigação, inclusive os caminhos que não deram certo.
+### Sem Manual
+
+Duas vezes durante o programa, a rotina de trilhas dá lugar a uma tarde de desafio: o **Sem Manual**. As datas são avisadas em [Announcements](https://github.com/orgs/Pijunior-TRAINEE/discussions/categories/announcements).
+
+**Como funciona**
+
+- Equipes de **3 a 5 pessoas** recebem uma **pergunta real** e têm uma tarde, de **3 a 6 horas**, para respondê-la com tecnologia.
+- **Não há manual:** nenhum passo a passo, nenhuma ferramenta obrigatória e nenhuma solução esperada. A proposta apresenta o problema e sugere pontos de partida. O que construir, como dividir o trabalho e quando parar são decisões da equipe.
+- O objetivo é um **MVP**: a menor versão que mostra que a ideia funciona e responde à pergunta. Uma resposta simples que roda com dados reais vale mais do que um projeto ambicioso pela metade.
+- Mentores circulam durante a tarde, mas **não resolvem**. Eles fazem perguntas e lembram do tempo.
+- No fim, cada equipe **apresenta** em cerca de 8 minutos a resposta, a demonstração e o caminho até ela, incluindo o que deu errado.
+
+**Como entregar:** um Pull Request por equipe no repositório [sem-manual](https://github.com/Pijunior-TRAINEE/sem-manual), com o código, um `README.md` (a resposta, como rodar e o que ficou de fora) e um `arquitetura.md` (como a solução funciona e por que a equipe escolheu esse caminho). O passo a passo está no README do repositório.
+
+**Como olhamos:** não há nota nem solução certa. Duas equipes podem responder de jeitos completamente diferentes, e as duas podem estar ótimas. Observamos a **resolução do problema**, a **autonomia**, a **criatividade** e o **trabalho em equipe**, e cada equipe recebe comentários.
+
+**Para chegar preparado:** traga o computador com o ambiente do [nivelamento](#nivelamento-inicial) funcionando e uma conta no GitHub. Não é preciso estudar nada antes: descobrir é parte do desafio.
 
 ### Projeto final
 
