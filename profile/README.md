@@ -80,7 +80,7 @@ Leia o conteúdo no **site** e use o **repositório** para entregar.
 | **Python** | Fundamentos, APIs e validação de dados | [Site](https://pijunior-trainee.github.io/trainee-python/) · [Repositório](https://github.com/Pijunior-TRAINEE/trainee-python) |
 | **SQL** | Consultas, modelagem e integração com Python | [Site](https://pijunior-trainee.github.io/trainee-SQL/) · [Repositório](https://github.com/Pijunior-TRAINEE/trainee-SQL) |
 | **Dados** | Pandas, visualização, base de estatística e Streamlit | [Site](https://pijunior-trainee.github.io/trainee-dados/) · [Repositório](https://github.com/Pijunior-TRAINEE/trainee-dados) |
-| **Web** | HTTP, APIs, servidores e webhooks | Em breve |
+| **Web** | HTTP, APIs, servidores e webhooks | [Site](https://pijunior-trainee.github.io/trainee-web/) · [Repositório](https://github.com/Pijunior-TRAINEE/trainee-web) |
 | **IA** | Fundamentos de LLM, arquitetura e testes | [Site](https://pijunior-trainee.github.io/trainee-ia/) · [Repositório](https://github.com/Pijunior-TRAINEE/trainee-ia) |
 | **Projeto final** | Repositório base e backlog do squad | Em breve |
 
