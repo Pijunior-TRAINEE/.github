@@ -58,7 +58,7 @@ São quatro semanas de fundamentos e duas de projeto final, entre janeiro e o in
 | 4 | IA e Web | Construir e testar uma solução com IA, e conectar sistemas |
 | 5 e 6 | Projeto final | Resolver um problema em equipe, do backlog à demonstração |
 
-**Cada pessoa tem um ritmo.** Quem já domina um conteúdo pode adiantar a trilha seguinte, depois de mostrar isso em um desafio curto.
+**Cada pessoa tem um ritmo.** Quem já domina o conteúdo de uma trilha pode pedir dispensa ao mentor antes de começá-la. A dispensa depende de uma entrevista curta, com perguntas sobre a trilha e um pequeno desafio prático. Não é uma prova: se não der, você faz a trilha normalmente.
 
 ### Sem Manual
 
