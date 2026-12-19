@@ -100,9 +100,21 @@ Leia o conteúdo no **site** e use o **repositório** para entregar.
 | **IA** | Fundamentos de LLM, arquitetura e testes | [Site](https://pijunior-trainee.github.io/trainee-ia/) · [Repositório](https://github.com/Pijunior-TRAINEE/trainee-ia) |
 | **Projeto final** | Repositório base e backlog do squad | Em breve |
 
+### Conheça os projetos da Pi Júnior
+
+As trilhas usam exemplos fictícios, mas tudo o que elas ensinam já apareceu em projetos de verdade. Os **projetos conceito** da Pi lib contam como três deles foram construídos: a arquitetura, os prompts, as decisões e, principalmente, o que deu errado.
+
+| Projeto | O que faz | Onde aparece no trainee |
+|---|---|---|
+| [**Pi-Importadora**](https://pijunior-ufmg.github.io/pi-lib/poc/piimportadora/) | Chatbot de vendas no WhatsApp: classifica a intenção, recomenda produtos do catálogo, registra a compra e coleta a avaliação | Web (módulo 4) e IA (módulos 1 e 4) |
+| [**Pi-Delivery**](https://pijunior-ufmg.github.io/pi-lib/poc/pidelivery/) | Coleta cardápios de uma plataforma de delivery, limpa os dados e classifica cada prato com IA | Web (módulos 5 e 6), Dados e IA (módulos 2 e 4) |
+| [**Pi-Editais**](https://pijunior-ufmg.github.io/pi-lib/poc/pieditais/) | Lê PDFs de editais, extrai os campos com IA, uma pessoa revisa e o sistema gera um relatório | IA (módulo 2) |
+
+Leia a **visão geral** de cada um durante a trilha indicada. Antes do projeto final, volte às seções de **decisões de projeto** e **problemas comuns**: elas mostram erros que o seu squad não precisa repetir.
+
 ### Quer ir além?
 
-As trilhas cobrem os fundamentos. O aprofundamento fica na [Pi lib](https://pijunior-ufmg.github.io/pi-lib/), que terá percursos para três perfis: **IA**, **Dados** e **Web**.
+As trilhas cobrem os fundamentos. O aprofundamento fica na [Pi lib](https://pijunior-ufmg.github.io/pi-lib/), com percursos para três perfis: [**IA**](https://pijunior-ufmg.github.io/pi-lib/aprofundamento/), [**Dados**](https://pijunior-ufmg.github.io/pi-lib/aprofundamento/dados/) e **Web**.
 
 ---
 
